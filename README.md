@@ -130,7 +130,7 @@ A complete manual testing project for the SauceDemo e-commerce application.
 
 **Testing Result:** 46/47 test cases passed — **97.87% Pass Rate**
 
-🔗 [View SauceDemo Manual Testing Project](./saucedemo-manual-testing)
+🔗 [View Project Repository](https://github.com/EshaIsrarX01/saucedemo-manual-testing)
 
 ---
 
@@ -205,8 +205,8 @@ I am currently building my portfolio toward opportunities in:
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: [Esha Israr](www.linkedin.com/in/eshaisrar08)
-- 📧 Email: [Esha Israr](eesha.israr08@gmail.com)
+- 💼 LinkedIn: [www.linkedin.com/in/eshaisrar08]
+- 📧 Email: [eesha.israr08@gmail.com]
 - 🐙 GitHub: [EshaIsrarX01](https://github.com/EshaIsrarX01)
 
 ---

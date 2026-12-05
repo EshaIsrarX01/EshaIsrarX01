@@ -1,6 +1,5 @@
 # Hi there, I'm Esha 🌷
 ## Software Engineer | Aspiring QA Engineer
-
 I'm a Software Engineering graduate with a CGPA of 3.6/4.0, and I'm building my career in **Software Quality Assurance**. I enjoy exploring applications, understanding how they work, spotting potential issues, and documenting test cases so that software becomes a little more reliable with every release.
 
 I completed the **10Pearls Shine QA Internship Program (5th Cohort)** in 2025, where I gained hands-on training in QA fundamentals, manual testing, API testing, test case management, and test automation. I'm now strengthening those skills through practical projects. 🧪
@@ -9,17 +8,17 @@ I completed the **10Pearls Shine QA Internship Program (5th Cohort)** in 2025, w
 
 ## 💻 Technical Skills
 
-**Manual Testing:** Functional Testing, Regression Testing, Exploratory Testing, Test Planning, Test Case Design, Test Execution, Defect Reporting
+- **Manual Testing:** Functional Testing, Regression Testing, Exploratory Testing, Test Planning, Test Case Design, Test Execution, Defect Reporting
 
-**Test Automation:** Selenium WebDriver, Java, TestNG, Maven, Page Object Model (POM), Cypress
+- **Test Automation:** Selenium WebDriver, Java, TestNG, Maven, Page Object Model (POM), Cypress
 
-**API Testing:** Postman, REST API Testing, Request/Response Validation, HTTP Methods and Status Codes
+- **API Testing:** Postman, REST API Testing, Request/Response Validation, HTTP Methods and Status Codes
 
-**Performance Testing:** Apache JMeter, API Testing Fundamentals, Introductory Performance Testing
+- **Performance Testing:** Apache JMeter, API Testing Fundamentals, Introductory Performance Testing
 
-**Programming & Database:** Java, Python, JavaScript, SQL, HTML, CSS, Database Testing Fundamentals
+- **Programming & Database:** Java, Python, JavaScript, SQL, HTML, CSS, Database Testing Fundamentals
 
-**Tools:** Git, GitHub, IntelliJ IDEA, Testworthy, Jira
+- **Tools:** Git, GitHub, IntelliJ IDEA, Testworthy, Jira, Firebase
 
 ---
 

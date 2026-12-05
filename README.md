@@ -85,5 +85,5 @@ I'm looking for entry-level opportunities in:
 
 - **LinkedIn:** [linkedin.com/in/eshaisrar08](https://www.linkedin.com/in/eshaisrar08/)
 - **GitHub:** [github.com/EshaIsrarX01](https://github.com/EshaIsrarX01)
-- **Portfolio:** [eshaisrarx01.github.io](https://eshaisrarx01.github.io/)
+- **Portfolio:** [eshaisrarx01.github.io](https://eshaisrarx01.github.io/EshaIsrarX01Portfolio/)
 - **Email:** [eesha.israr08@gmail.com](mailto:eesha.israr08@gmail.com)
